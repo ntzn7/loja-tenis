@@ -1,0 +1,81 @@
+.sub-header{
+    background-color: #000000;
+    color: #333;
+    margin-top: 80px;
+    box-shadow: 5px 5px 5px 5px #cecbcb;
+}
+
+   .sub-nav{
+    background-color: rgb(0, 0, 0);
+    font-family: system-ui,system-ui,'Segoe UI','Open Sans', 'Helvetica Neue', sans-serif;
+    height: 8vh;
+    padding-right: 999px;
+    margin-left: -8px;
+    margin-right: -8px;
+    }
+
+.sub-list{
+    display: flex;
+    gap: 0px;
+    list-style: none; 
+    font-size:0.9rem;
+}
+
+ h1 {
+    margin-top:30px;
+    margin-bottom:10px;
+    margin-left: 90px;
+    font-size: 60px;
+    font-family: "Courier New", monospace;
+}
+
+.card_principal{
+    display: flex;
+    margin-top:0px;
+    margin-bottom: 20px;
+    margin-left: 90px;
+    margin-right: 300px;
+}
+
+.card_principal img{
+    width: 800px;
+    height: 460px;
+    box-shadow: 1px 7px 8px 6px #c0c0c0;
+    border-radius: 5px;
+}
+
+.card_principal h2{
+    margin-top:100px;
+    margin-bottom: 110px;
+    margin-left:820px;
+    background-color: rgb(255, 255, 255);
+    padding: 50px 20px 50px 10px;
+    text-align: center;
+    border-radius: 3px;
+    position: absolute;
+    font-style: italic;
+    font-size:1.7rem;
+}
+
+.container_conteudo{
+    display: flex;
+    margin-top: 60px;
+    margin-bottom: 30px;
+    margin-left: 90px;
+    margin-right: 300px;
+    background-color: #c7c5c5;
+    border-radius: 8px;
+}
+
+.imagem{
+    width:370px;
+    height: 240px;
+}
+
+.texto_conteudo{
+    display: flex;
+    flex-direction: column;
+    margin-left: 30px;
+    
+
+}

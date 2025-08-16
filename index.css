@@ -1,0 +1,171 @@
+
+    .cabecalho{
+        text-decoration: none;
+        transition: 0.3;
+        color: aliceblue;
+        display: inline block;
+        margin: 0 0 0 15px;
+    }
+
+    .cabecalho:hover{
+        opacity: 0.7;
+    }
+
+     a{
+        text-decoration: none;     
+        color: rgb(0, 0, 0);
+    }
+
+    .logo{
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-decoration: none;
+    transition: 0.3;
+    color: aliceblue;
+    display: inline block;
+    margin: 0 0 0 15px;
+    font-size: 1.6rem;
+    font-weight: 700;
+    }
+
+     .logo:hover{
+        opacity: 0.7;
+    }
+
+    header{
+    position: fixed;
+    margin: 0;
+    top: 0;
+    width: 100%;
+    clear: both;
+    z-index: 999;
+    }
+
+    nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(7, 32, 54);
+    font-family: system-ui,system-ui,'Segoe UI','Open Sans', 'Helvetica Neue', sans-serif;
+    height: 10vh;
+    margin-left: -8px;
+    }
+
+    .nav-list{
+    display: flex;
+    gap: 32px;
+    list-style: none; 
+    font-size: 1.1rem;
+    font-weight: 900;
+    }
+
+    .background {
+      background-image: url('imagens/image.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -2;
+      filter: blur(2px);
+      opacity: 0.9; /* Baixa opacidade */
+    }
+
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5); /* escurece a imagem */
+      z-index: -1;
+    }
+
+
+    .container {
+    display: flex;
+    gap: 80px;
+    margin-bottom: 80px;
+    background-color: rgb(229, 229, 229);
+    padding-left: 150px;
+  }
+
+.conteudo {
+    width: 300px;
+    height: 280px;
+    box-shadow: 1px 1px 5px 5px #000000;
+    border-radius: 3%;
+    margin-top: 90px;
+    margin-left: 30px;
+    margin-bottom: 90px;
+  
+  }
+
+  .conteudo:hover{
+        -webkit-transform:scale(1.1);
+        transform:scale(1.1);
+        transition: 500ms linear;
+    }
+
+
+  .container img{
+    width: 300px;
+    height: 280px;
+  }
+
+.paragrafo{
+    text-align: center;
+}
+
+/* conteudo principal PUMA|ADIDAS|NIKE|TESLA  */
+.container-conteudo {
+    display: flex;
+    gap: 80px;
+    margin-bottom: 80px;
+    background-color: rgb(229, 229, 229);
+    padding-left: 150px;
+  }
+
+.conteudo1 {
+    width: 300px;
+    height: 280px;
+    box-shadow: 1px 1px 5px 5px #000000;
+    border-radius: 3%;
+    margin-top: 90px;
+    margin-left: 30px;
+    margin-bottom: 90px;
+  
+  }
+
+  .conteudo1:hover{
+        -webkit-transform:scale(1.1);
+        transform:scale(1.1);
+        transition: 500ms linear;
+    }
+
+
+  .container-conteudo img{
+    padding-bottom: 90px;
+    width: 300px;
+    height: 280px;
+  }
+/* conteudo principal PUMA|ADIAS|NIKE|TESLA  */
+
+    footer{
+        color: rgb(255, 255, 255);
+        margin-top: 19px;
+        background-color: rgb(7, 32, 54);
+        width: 101%;
+        height: 40px;
+        margin-left: -10px;
+        margin-right: 1px;
+        text-align: center;
+        bottom: 0;
+        position: fixed;
+        margin-top: 10px;
+    }
+

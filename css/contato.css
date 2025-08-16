@@ -1,0 +1,62 @@
+.conteudo1{
+    width:400px;
+    height:500px;
+    box-shadow: 1px 1px 5px 5px #000000;
+    margin-left:9%;
+    margin-top:200px;
+    background-color: rgb(0, 255, 30);
+    color: #000000;
+    text-align: center;
+    margin-bottom: 40px;
+    border-radius: 10%;
+}
+.conteudo1:hover{
+        -webkit-transform:scale(1.1);
+        transform:scale(1.1);
+        transition: 500ms linear;
+    }
+
+.conteudo2{
+    width:400px;
+    height:500px;
+    box-shadow: 1px 1px 5px 5px #000000;
+    margin-left:9%;
+    margin-top:200px;
+    background-color: rgb(240, 71, 255);
+    color: #000000;
+    text-align: center;
+    margin-bottom: 40px;
+    border-radius: 10%;
+    padding: 30px;
+}
+
+.conteudo2:hover{
+    -webkit-transform:scale(1.1);
+    transform:scale(1.1);
+    transition: 500ms linear;
+}
+
+.conteudo3{
+    width:400px;
+    height:500px;
+    box-shadow: 1px 1px 5px 5px #000000;
+    margin-left:9%;
+    margin-top:200px;
+    background-color: rgb(231, 229, 249);
+    color: #000000;
+    text-align: center;
+    margin-bottom: 40px;
+    border-radius: 10%;
+}
+
+.conteudo3:hover{
+    -webkit-transform:scale(1.1);
+    transform:scale(1.1);
+    transition: 500ms linear;
+}
+
+.container1{
+    display: flex;
+}
+
+

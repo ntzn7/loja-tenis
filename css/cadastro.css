@@ -1,0 +1,104 @@
+
+.sv:hover {
+    background-color: aquamarine;
+    opacity: 56%;
+    
+}
+
+.sv{
+    background-color: aquamarine;
+}
+
+
+.divheader{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 10%;
+}
+
+#myheader {
+    text-align: center;
+    border:solid 5px;
+    border-radius: 20px;
+    display: flex;
+    color: rgb(255, 255, 255);
+    font-size: 25px;
+    background-color: black;
+    opacity: 0.7; 
+    
+    flex-direction: column;
+    justify-content: space-around;
+    width: 50%;
+    margin-top: 5%;
+}
+
+.back{
+    color: aquamarine;
+    margin-left: 620px;
+    margin-top: -30px; 
+    font-size: medium;
+}
+
+
+
+
+
+@media only screen and (max-width: 576px) {
+    #myheader {
+        width: 50%;
+        font-size: 10px;
+    }
+
+    #myheader input{
+        width: 30%;
+    }
+    
+}
+
+@media only screen and (max-width: 768px) {
+    #myheader {
+        width: 40%;
+        font-size: 10px;
+    }
+    #myheader input{
+        width: 30%;
+    }
+}
+
+@media only screen and (max-width: 992px) {
+    #myheader {
+        width: 40%;
+        font-size: 10px;
+    }
+    #myheader input{
+        width: 30%;
+    }
+}
+
+@media only screen and (max-width: 1280px) {
+    #myheader {
+        width: 30%;
+        font-size: 20px;
+    }
+    #myheader input{
+        width: 30%;
+    }
+}
+
+@media only screen and (max-width: 1920px) {
+    #myheader {
+        width: 40%;
+        font-size: 30px;
+    }
+    #myheader input{
+        width: 40%;
+    }
+}
+
+
+
+
+
+
+
